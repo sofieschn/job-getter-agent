@@ -1,0 +1,188 @@
+{
+  "config": {
+    "job": "samples/job.txt",
+    "profile": "samples/profile.txt",
+    "company": "Nordea",
+    "role": "Graduate for AI, Tech & Data",
+    "tone": "professional",
+    "max_words": 320,
+    "threshold": 95,
+    "max_iters": 4,
+    "use_mcp": false
+  },
+  "keywords": [
+    "analytics",
+    "pipelines",
+    "python",
+    "sql",
+    "analyst",
+    "build",
+    "dashboards",
+    "data",
+    "experimentation",
+    "hiring",
+    "impact",
+    "improve"
+  ],
+  "normalized_profile": "Name: Sofie Schnitzer\nHeadline: M.Sc. Software Engineering of Distributed Systems at KTH\nLocation: Stockholm, Stockholms län, Sverige\nExperience records:\n- Company: ASSA ABLOY Group; Role: Master Thesis Intern; Date: januari 2026 - Present (2 månader); Location: Stockholms kommun; Details: Scalable AI with MCP | KTH AI Society\n- Company: Scalable AI with MCP; Role: KTH AI Society; Date: 1 år 1 månad; Details: Head of IT and Board Member\n- Role: Head of IT and Board Member; Date: augusti 2025 - Present (7 månader); Location: Stockholms kommun; Details: Developer\n- Role: Developer; Date: februari 2025 - augusti 2025 (7 månader); Location: Stockholms kommun; Details: Tendium\n- Role: Tendium; Date: 1 år 9 månader\n- Company: Tendium; Date: Junior Analyst\n- Date: september 2024 - Present (1 år 6 månader); Location: Stockholm; Details: Data Analyst Intern\n- Role: Data Analyst Intern; Date: juni 2024 - augusti 2024 (3 månader); Location: Stockholms kommun, Stockholms län, Sverige; Details: lululemon | Educator (Sales)\n- Company: lululemon; Role: Educator (Sales); Date: juni 2023 - januari 2024 (8 månader); Location: Stockholms kommun; Details: Homage Sthlm | Student Brand Ambassador\n- Company: Homage Sthlm; Role: Student Brand Ambassador; Date: september 2022 - juni 2023 (10 månader); Location: Lund, Skåne, Sverige; Details: Page 1 of 2 | EY",
+  "stop_reason": "no_improvement",
+  "final_score": 64,
+  "iterations": [
+    {
+      "iteration": 1,
+      "score": 70,
+      "report": {
+        "overall_score": 70,
+        "subscores": {
+          "word_count": 100,
+          "keyword_coverage": 100,
+          "evidence_density": 28,
+          "structure": 100,
+          "repetition_penalty": 6
+        },
+        "word_count": 251,
+        "constraints": {
+          "min_words": 180,
+          "max_words": 320
+        },
+        "keywords": {
+          "target": [
+            "analytics",
+            "pipelines",
+            "python",
+            "sql",
+            "analyst",
+            "build",
+            "dashboards",
+            "data",
+            "experimentation",
+            "hiring",
+            "impact",
+            "improve"
+          ],
+          "found": [
+            "analytics",
+            "pipelines",
+            "python",
+            "sql",
+            "analyst",
+            "build",
+            "dashboards",
+            "data",
+            "experimentation",
+            "hiring",
+            "impact",
+            "improve"
+          ],
+          "missing": []
+        },
+        "evidence_detail": {
+          "metrics": 0,
+          "named_items": 0,
+          "role_terms": 2
+        },
+        "structure_checks": {
+          "greeting": true,
+          "intro": true,
+          "fit": true,
+          "closing": true
+        },
+        "repeated_phrases": [
+          "ai tech data",
+          "to this role",
+          "contribute to nordea"
+        ],
+        "todo_list": [
+          "Add concrete evidence: metrics, outcomes, and named projects/roles.",
+          "Reduce repeated phrases and vary wording.",
+          "Name the exact role (Graduate for AI, Tech & Data) and why it fits your goals.",
+          "Reduce skill-list style phrasing and focus more on motivation and concrete fit."
+        ],
+        "motivation_checks": {
+          "company_mentioned": true,
+          "role_mentioned": false,
+          "motivation_language": true
+        }
+      },
+      "letter": "Dear Hiring Team at Nordea,\n\nI am writing to express my enthusiasm for the Graduate position in AI, Tech & Data at Nordea. Currently pursuing my M.Sc. in Software Engineering of Distributed Systems at KTH, I have developed a strong foundation in analytics, data pipelines, and programming languages such as Python and SQL. My hands-on experience as a Junior Analyst and Data Analyst Intern has equipped me with the skills to build and improve data dashboards, collaborate with cross-functional teams, and apply an experimentation mindset to drive measurable impact.\n\nWhat I bring to this role includes:\n\n- Building and optimizing SQL and Python pipelines to streamline data processing and support analytics needs.\n- Creating dashboards that translate complex data into clear, actionable insights for stakeholders.\n- Partnering with product teams to design experiments and analyze results, fostering data-driven decision-making.\n- Leading IT initiatives and development projects in my role as Head of IT at KTH AI Society, demonstrating leadership and technical expertise.\n- A passion for storytelling with data, ensuring analytics deliver real business value and continuous improvement.\n\nNordea’s commitment to innovation and responsible finance resonates deeply with me. I am particularly drawn to this role because it offers the opportunity to work at the intersection of AI, data, and product development within a forward-thinking financial institution. I am eager to contribute to Nordea’s mission by leveraging my technical skills and analytical mindset to improve processes and create meaningful impact.\n\nThank you for considering my application. I look forward to the possibility of discussing how I can contribute to Nordea’s AI, Tech & Data team.\n\nWarm regards,  \nSofie Schnitzer"
+    },
+    {
+      "iteration": 2,
+      "score": 64,
+      "report": {
+        "overall_score": 64,
+        "subscores": {
+          "word_count": 100,
+          "keyword_coverage": 58,
+          "evidence_density": 28,
+          "structure": 100,
+          "repetition_penalty": 2
+        },
+        "word_count": 237,
+        "constraints": {
+          "min_words": 180,
+          "max_words": 320
+        },
+        "keywords": {
+          "target": [
+            "analytics",
+            "pipelines",
+            "python",
+            "sql",
+            "analyst",
+            "build",
+            "dashboards",
+            "data",
+            "experimentation",
+            "hiring",
+            "impact",
+            "improve"
+          ],
+          "found": [
+            "analytics",
+            "pipelines",
+            "analyst",
+            "dashboards",
+            "data",
+            "hiring",
+            "impact"
+          ],
+          "missing": [
+            "python",
+            "sql",
+            "build",
+            "experimentation",
+            "improve"
+          ]
+        },
+        "evidence_detail": {
+          "metrics": 0,
+          "named_items": 0,
+          "role_terms": 2
+        },
+        "structure_checks": {
+          "greeting": true,
+          "intro": true,
+          "fit": true,
+          "closing": true
+        },
+        "repeated_phrases": [
+          "ai tech data"
+        ],
+        "todo_list": [
+          "Increase keyword alignment: python, sql, build, experimentation, improve.",
+          "Add concrete evidence: metrics, outcomes, and named projects/roles.",
+          "Reduce repeated phrases and vary wording.",
+          "Name the exact role (Graduate for AI, Tech & Data) and why it fits your goals."
+        ],
+        "motivation_checks": {
+          "company_mentioned": true,
+          "role_mentioned": false,
+          "motivation_language": true
+        }
+      },
+      "letter": "Dear Hiring Team at Nordea,\n\nI am excited to apply for the Graduate position in AI, Tech & Data at Nordea. As a current M.Sc. student in Software Engineering of Distributed Systems at KTH, I have gained practical experience in building data pipelines and developing analytics solutions that support informed decision-making. My internships as a Junior Analyst and Data Analyst have allowed me to collaborate closely with product teams, design experiments, and create dashboards that translate complex data into actionable insights.\n\nWhat motivates me most about this role is the opportunity to contribute to Nordea’s innovative approach to AI and data within the financial sector. I am inspired by Nordea’s commitment to responsible finance and its focus on leveraging technology to create real value for customers. This aligns perfectly with my passion for using data not just to analyze, but to tell meaningful stories that drive continuous improvement.\n\nIn my role as Head of IT at the KTH AI Society, I led projects that combined technical development with team collaboration, reinforcing my ability to work effectively in dynamic, cross-functional environments. I am eager to bring this blend of technical skills, leadership experience, and a strong analytical mindset to Nordea’s AI, Tech & Data team.\n\nJoining Nordea represents a unique chance to grow professionally while contributing to a forward-thinking company that values innovation and impact. I look forward to the possibility of discussing how my background and enthusiasm can support Nordea’s mission.\n\nThank you for your consideration.\n\nWarm regards,  \nSofie Schnitzer"
+    }
+  ],
+  "latest_letter": "Dear Hiring Team at Nordea,\n\nI am excited to apply for the Graduate position in AI, Tech & Data at Nordea. As a current M.Sc. student in Software Engineering of Distributed Systems at KTH, I have gained practical experience in building data pipelines and developing analytics solutions that support informed decision-making. My internships as a Junior Analyst and Data Analyst have allowed me to collaborate closely with product teams, design experiments, and create dashboards that translate complex data into actionable insights.\n\nWhat motivates me most about this role is the opportunity to contribute to Nordea’s innovative approach to AI and data within the financial sector. I am inspired by Nordea’s commitment to responsible finance and its focus on leveraging technology to create real value for customers. This aligns perfectly with my passion for using data not just to analyze, but to tell meaningful stories that drive continuous improvement.\n\nIn my role as Head of IT at the KTH AI Society, I led projects that combined technical development with team collaboration, reinforcing my ability to work effectively in dynamic, cross-functional environments. I am eager to bring this blend of technical skills, leadership experience, and a strong analytical mindset to Nordea’s AI, Tech & Data team.\n\nJoining Nordea represents a unique chance to grow professionally while contributing to a forward-thinking company that values innovation and impact. I look forward to the possibility of discussing how my background and enthusiasm can support Nordea’s mission.\n\nThank you for your consideration.\n\nWarm regards,  \nSofie Schnitzer"
+}
